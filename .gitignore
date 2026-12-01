@@ -1,0 +1,9 @@
+# Obsidian: 기기마다 달라지는 임시 파일
+**/.trash/
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+
+# OS
+.DS_Store
+Thumbs.db
